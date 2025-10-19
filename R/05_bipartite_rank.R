@@ -76,12 +76,12 @@ bipartite_rank <- function(
           weight_name = weight_name,
           duplicates = duplicates[1]
         )
-      }else if(length(class(data)) == 1 & class(data) == "matrix"){
+      }else if(is.matrix(data)){
         adj_mat <- sparsematrix_from_matrix(data)
-      }else if(class(data) == "dgCMatrix"){
+      }else if(inherits(data, "dgCMatrix")){
         adj_mat <- data
       }
-      else if(class(data) != "dgCMatrix"){
+      else if(!inherits(data, "dgCMatrix")){
         stop('data is not a data.frame, tbl_df, data.table, matrix, or dgCMatrix')
       }
 
@@ -172,4 +172,5 @@ bipartite_rank <- function(
       return(rank)
 
 }
+
 

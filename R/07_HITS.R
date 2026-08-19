@@ -20,11 +20,13 @@
 #' @return A dataframe containing each node name and node rank. If return_data_frame changed to FALSE or input data is classed as an adjacency matrix, returns a vector of node ranks. Does not return node ranks for isolates.
 #' @keywords Bipartite rank centrality HITS
 #' @export
-#' @import Matrix data.table
+#' @import Matrix
+#' @importFrom data.table := data.table
 #' @md
 #' @references 
 #' Jon M. Kleinberg. "Authoritative sources in a hyperlinked environment". *J. ACM*, 46(5):604-632, September 1999.
 #' @examples
+#' library(data.table)
 #' #create edge list between patients and providers
 #'     df <- data.table(
 #'       patient_id = sample(x = 1:10000, size = 10000, replace = TRUE),

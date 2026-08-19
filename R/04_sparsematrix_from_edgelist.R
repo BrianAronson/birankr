@@ -8,7 +8,8 @@
 #' @param is_bipartite Indicate whether input data is bipartite (rather than unipartite/one-mode). Defaults to TRUE.
 #' @keywords dgCMatrix
 #' @export
-#' @import Matrix data.table
+#' @import Matrix
+#' @importFrom data.table := data.table
 #' @return A sparse matrix of class dgCMatrix.
 #' @examples
 #'#make edge.list

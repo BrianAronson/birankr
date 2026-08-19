@@ -20,11 +20,13 @@
 #' @return A dataframe containing each node name and node rank. If return_data_frame changed to FALSE or input data is classed as an adjacency matrix, returns a vector of node ranks. Does not return node ranks for isolates.
 #' @keywords Bipartite rank centrality CoHITS
 #' @export
-#' @import Matrix data.table
+#' @import Matrix
+#' @importFrom data.table := data.table
 #' @md
 #' @references 
 #' Hongbo Deng, Michael R. Lyu, and Irwin King. "A generalized co-hits algorithm and its application to bipartite graphs". In *Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining*,  KDD '09,  pages 239-248,  New York,  NY, USA, 2009. ACM.
 #' @examples
+#' library(data.table)
 #' #create edge list between patients and providers
 #'     df <- data.table(
 #'       patient_id = sample(x = 1:10000, size = 10000, replace = TRUE),

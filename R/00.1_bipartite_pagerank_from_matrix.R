@@ -8,7 +8,8 @@
 # #' @param max_iter Maximum number of iterations algorithm will run before model fails to converge. Defaults to 200.
 # #' @param tol Maximum tolerance of model convergence. Defaults to 1.0e-4.
 # #' @param verbose Show the progress of this function. Defaults to FALSE.
-# #' @import Matrix data.table
+# #' @import Matrix
+#' @importFrom data.table := data.table
 
 bipartite_pagerank_from_matrix <- function(
                      adj_mat,

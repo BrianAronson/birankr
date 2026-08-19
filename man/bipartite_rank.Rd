@@ -70,6 +70,7 @@ BiRank \tab \eqn{K_p^{-1/2} W^T K_d^{-1/2}} \tab \eqn{K_d^{-1/2} W K_p^{-1/2}}
 }
 }
 \examples{
+library(data.table)
 #create edge list between patients and providers
     df <- data.table(
       patient_id = sample(x = 1:10000, size = 10000, replace = TRUE),

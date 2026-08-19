@@ -18,7 +18,8 @@
 #' @keywords Bipartite PageRank rank centrality
 #' @return A dataframe containing each node name and node rank. If return_data_frame changed to FALSE or input data is classed as an adjacency matrix, returns a vector of node ranks. Does not return node ranks for isolates.
 #' @export
-#' @import Matrix data.table
+#' @import Matrix
+#' @importFrom data.table := data.table
 #' @md
 #' @references
 #' Lawrence Page, Sergey Brin, Rajeev Motwani, and Terry Winograd. "The pagerank citation ranking: Bringing order to the web". Technical report, Stanford InfoLab, 1999

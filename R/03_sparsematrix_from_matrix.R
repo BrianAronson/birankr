@@ -3,7 +3,8 @@
 #' @param adj_mat Adjacency matrix.
 #' @keywords dgCMatrix matrix
 #' @export
-#' @import Matrix data.table
+#' @import Matrix
+#' @importFrom data.table := data.table
 #' @return A sparse matrix of class dgCMatrix.
 #' @examples
 #'#make matrix
